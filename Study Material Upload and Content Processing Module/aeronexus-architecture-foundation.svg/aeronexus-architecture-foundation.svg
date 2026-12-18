@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">AeroNexus Technical Architecture Foundation</title>
+  <desc id="desc">Architecture diagram showing Python and Flask application, LangGraph six-agent workflow with shared AgentState, Groq Llama, aviation and weather APIs, OpenSky, Twilio, relational database and secure environment configuration.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071629"/><stop offset="1" stop-color="#102c49"/></linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#48e0df"/><stop offset="1" stop-color="#54a9ff"/></linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <style>text{font-family:Inter,Segoe UI,Arial,sans-serif;fill:#edf7ff}.muted{fill:#9db4ca}.small{font-size:13px;letter-spacing:.25px}.tiny{font-size:11px}.label{font-size:16px;font-weight:700}.title{font-size:39px;font-weight:750;letter-spacing:-1px}.sub{font-size:18px}.card{fill:#102943;stroke:#28506d;stroke-width:1.5}.line{fill:none;stroke:#4cbed6;stroke-width:2}.dash{stroke-dasharray:6 7}</style>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/><circle cx="1340" cy="105" r="260" fill="#1a6590" opacity=".1"/><circle cx="160" cy="790" r="270" fill="#21c9c1" opacity=".06"/>
+  <text x="70" y="59" class="small" fill="#54e0dd" font-weight="700" letter-spacing="3">AERONEXUS  /  SYSTEM DESIGN</text>
+  <text x="70" y="110" class="title">Architecture Foundation</text>
+  <text x="70" y="145" class="sub muted">Application services, shared agent state and connected airport data</text>
+  <!-- external services left -->
+  <g transform="translate(55 206)">
+    <rect width="280" height="325" rx="22" class="card"/>
+    <text x="140" y="32" class="small" text-anchor="middle" fill="#75dfe0" font-weight="700" letter-spacing="1.5">CONNECTED SERVICES</text>
+    <g transform="translate(18 53)"><rect width="244" height="54" rx="13" fill="#153651"/><circle cx="26" cy="27" r="7" fill="#58dfe0"/><text x="47" y="24" class="label">Aviation schedules</text><text x="47" y="43" class="tiny muted">Flight and airport records</text></g>
+    <g transform="translate(18 117)"><rect width="244" height="54" rx="13" fill="#153651"/><circle cx="26" cy="27" r="7" fill="#58dfe0"/><text x="47" y="24" class="label">Weather API</text><text x="47" y="43" class="tiny muted">Conditions and alerts</text></g>
+    <g transform="translate(18 181)"><rect width="244" height="54" rx="13" fill="#153651"/><circle cx="26" cy="27" r="7" fill="#58dfe0"/><text x="47" y="24" class="label">OpenSky Network</text><text x="47" y="43" class="tiny muted">Aircraft telemetry</text></g>
+    <g transform="translate(18 245)"><rect width="244" height="54" rx="13" fill="#153651"/><circle cx="26" cy="27" r="7" fill="#58dfe0"/><text x="47" y="24" class="label">Twilio messaging</text><text x="47" y="43" class="tiny muted">Passenger updates</text></g>
+  </g>
+  <!-- central app boundary -->
+  <rect x="375" y="186" width="830" height="496" rx="28" fill="#0b2239" stroke="#397591" stroke-width="1.7"/>
+  <text x="400" y="217" class="small" fill="#75dfe0" font-weight="700" letter-spacing="1.6">AERONEXUS APPLICATION  /  PYTHON DEVELOPMENT ENVIRONMENT</text>
+  <g transform="translate(405 238)"><rect width="240" height="72" rx="16" fill="#153651" stroke="#38738c"/><text x="120" y="31" text-anchor="middle" class="label">Flask Backend</text><text x="120" y="54" text-anchor="middle" class="small muted">REST APIs · validation · services</text></g>
+  <g transform="translate(710 238)"><rect width="455" height="72" rx="16" fill="#153651" stroke="#38738c"/><text x="227" y="31" text-anchor="middle" class="label">LangGraph Orchestration</text><text x="227" y="54" text-anchor="middle" class="small muted">Sequential specialist analysis · shared state</text></g>
+  <path d="M645 274h65m-9-7 9 7-9 7" class="line"/>
+  <!-- workflow agent row -->
+  <text x="785" y="338" text-anchor="middle" class="tiny" fill="#9db4ca" letter-spacing="1">SHARED AgentState  ·  disruption facts  ·  agent findings  ·  errors  ·  plan</text>
+  <g transform="translate(404 359)">
+    <rect width="128" height="62" rx="13" class="card"/><text x="64" y="26" text-anchor="middle" class="label">Flight</text><text x="64" y="47" text-anchor="middle" class="tiny muted">delay impact</text>
+    <path d="M130 31h19m-6-5 6 5-6 5" class="line"/>
+    <rect x="151" width="128" height="62" rx="13" class="card"/><text x="215" y="26" text-anchor="middle" class="label">Passenger</text><text x="215" y="47" text-anchor="middle" class="tiny muted">care &amp; options</text>
+    <path d="M281 31h19m-6-5 6 5-6 5" class="line"/>
+    <rect x="302" width="128" height="62" rx="13" class="card"/><text x="366" y="26" text-anchor="middle" class="label">Gate</text><text x="366" y="47" text-anchor="middle" class="tiny muted">stand conflicts</text>
+    <path d="M432 31h19m-6-5 6 5-6 5" class="line"/>
+    <rect x="453" width="128" height="62" rx="13" class="card"/><text x="517" y="26" text-anchor="middle" class="label">Baggage</text><text x="517" y="47" text-anchor="middle" class="tiny muted">handling impact</text>
+    <path d="M583 31h19m-6-5 6 5-6 5" class="line"/>
+    <rect x="604" width="128" height="62" rx="13" class="card"/><text x="668" y="26" text-anchor="middle" class="label">Crew</text><text x="668" y="47" text-anchor="middle" class="tiny muted">duty constraints</text>
+  </g>
+  <path d="M1135 421v42h-190" class="line"/><path d="M915 463h-20" class="line"/>
+  <g transform="translate(710 463)"><rect width="330" height="71" rx="16" fill="#0d2540" stroke="#51d7dc" stroke-width="2" filter="url(#glow)"/><text x="165" y="30" text-anchor="middle" class="label">Resolution Agent</text><text x="165" y="53" text-anchor="middle" class="small muted">Prioritised recovery plan · validated JSON</text></g>
+  <g transform="translate(495 563)"><rect width="590" height="74" rx="16" fill="#153651"/><text x="295" y="29" text-anchor="middle" class="label">Decision support output</text><text x="295" y="52" text-anchor="middle" class="small muted">Actions · rationale · confidence · missing data · operator review</text></g>
+  <path d="M875 534v29" class="line"/>
+  <!-- right provider/model and database -->
+  <g transform="translate(1240 206)">
+    <rect width="305" height="190" rx="22" class="card"/>
+    <text x="152" y="32" text-anchor="middle" class="small" fill="#75dfe0" font-weight="700" letter-spacing="1.4">GENERATIVE AI</text>
+    <rect x="23" y="52" width="259" height="82" rx="15" fill="#153651"/>
+    <text x="152" y="83" text-anchor="middle" class="label">Groq API</text><text x="152" y="108" text-anchor="middle" class="small muted">Llama 3.3 · structured analysis</text>
+    <text x="152" y="160" text-anchor="middle" class="tiny muted">Schema validation · safe fallback</text>
+  </g>
+  <g transform="translate(1240 426)">
+    <rect width="305" height="145" rx="22" class="card"/>
+    <text x="152" y="32" text-anchor="middle" class="small" fill="#75dfe0" font-weight="700" letter-spacing="1.4">OPERATIONAL STORAGE</text>
+    <ellipse cx="152" cy="70" rx="66" ry="17" fill="#16415c" stroke="#51d7dc" stroke-width="1.5"/><path d="M86 70v30c0 10 30 17 66 17s66-7 66-17V70" fill="#0d2944" stroke="#51d7dc" stroke-width="1.5"/><path d="M86 84c0 10 30 17 66 17s66-7 66-17" fill="none" stroke="#42b7ca"/>
+    <text x="152" y="140" text-anchor="middle" class="small muted">SQLAlchemy · relational database</text>
+  </g>
+  <!-- integration connections -->
+  <path d="M335 365h40" class="line dash"/><path d="M1205 277h35" class="line dash"/><path d="M1205 475h35" class="line dash"/>
+  <!-- env security footer -->
+  <g transform="translate(310 735)">
+    <rect width="980" height="105" rx="22" fill="#0b2239" stroke="#2b5875" stroke-width="1.5"/>
+    <path d="M53 34l22-9 22 9v18c0 16-12 27-22 32C65 79 53 68 53 52z" fill="#153c53" stroke="#62d9df" stroke-width="2"/><path d="M66 52l7 7 13-15" fill="none" stroke="#73e1d7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="122" y="43" class="label">Secure configuration</text><text x="122" y="69" class="small muted">API keys, database URLs and messaging credentials supplied through environment variables</text>
+    <rect x="720" y="27" width="225" height="51" rx="13" fill="#153651"/><text x="832" y="49" text-anchor="middle" class="small" fill="#73dfe0" font-weight="700">.env.example</text><text x="832" y="67" text-anchor="middle" class="tiny muted">safe placeholders · never commit secrets</text>
+  </g>
+  <text x="800" y="875" text-anchor="middle" class="tiny muted">AERONEXUS  /  MODULAR PROVIDERS · AUDITABLE WORKFLOW · RESILIENT FALLBACKS</text>
+</svg>
