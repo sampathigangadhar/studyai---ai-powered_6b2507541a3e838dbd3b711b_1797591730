@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">AeroNexus Operational Database and Disruption Engine</title>
+  <desc id="desc">Relational SQLAlchemy database for three Indian airports connected to schedule monitoring, disruption thresholds, severity classification, what-if simulation and OpenSky live telemetry.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071629"/><stop offset="1" stop-color="#102c49"/></linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#48e0df"/><stop offset="1" stop-color="#54a9ff"/></linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <style>text{font-family:Inter,Segoe UI,Arial,sans-serif;fill:#edf7ff}.muted{fill:#9db4ca}.small{font-size:13px;letter-spacing:.25px}.tiny{font-size:11px}.label{font-size:16px;font-weight:700}.title{font-size:38px;font-weight:750;letter-spacing:-1px}.sub{font-size:18px}.card{fill:#102943;stroke:#28506d;stroke-width:1.5}.line{fill:none;stroke:#4cbed6;stroke-width:2}</style>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/><circle cx="1320" cy="120" r="250" fill="#1a6590" opacity=".1"/><circle cx="190" cy="760" r="270" fill="#21c9c1" opacity=".06"/>
+  <text x="70" y="58" class="small" fill="#54e0dd" font-weight="700" letter-spacing="3">AERONEXUS  /  OPERATIONAL DATA + AUTOMATION</text>
+  <text x="70" y="109" class="title">Airport Database &amp; Disruption Engine</text>
+  <text x="70" y="144" class="sub muted">A shared operational picture for three airports, with monitoring and scenario analysis</text>
+  <!-- airports strip -->
+  <g transform="translate(70 175)">
+    <rect width="1460" height="73" rx="18" fill="#0b2239" stroke="#2b5875"/>
+    <text x="28" y="43" class="small" fill="#75dfe0" font-weight="700" letter-spacing="1">AIRPORT NETWORK</text>
+    <path d="M245 18v37M700 18v37M1150 18v37" stroke="#274b67"/>
+    <text x="365" y="34" text-anchor="middle" class="label">HYD</text><text x="365" y="55" text-anchor="middle" class="tiny muted">Hyderabad</text>
+    <text x="900" y="34" text-anchor="middle" class="label">BOM</text><text x="900" y="55" text-anchor="middle" class="tiny muted">Mumbai</text>
+    <text x="1325" y="34" text-anchor="middle" class="label">VTZ</text><text x="1325" y="55" text-anchor="middle" class="tiny muted">Visakhapatnam</text>
+  </g>
+  <!-- database side -->
+  <g transform="translate(70 285)">
+    <rect width="510" height="405" rx="24" class="card"/>
+    <text x="255" y="37" text-anchor="middle" class="small" fill="#75dfe0" font-weight="700" letter-spacing="1.6">RELATIONAL DIGITAL TWIN</text>
+    <g transform="translate(158 60)" filter="url(#glow)">
+      <ellipse cx="97" cy="20" rx="97" ry="20" fill="#16415c" stroke="#51d7dc" stroke-width="2"/>
+      <path d="M0 20v76c0 12 43 22 97 22s97-10 97-22V20" fill="#0d2944" stroke="#51d7dc" stroke-width="2"/>
+      <path d="M0 45c0 12 43 22 97 22s97-10 97-22M0 70c0 12 43 22 97 22s97-10 97-22" fill="none" stroke="#42b7ca" stroke-width="1.5"/>
+    </g>
+    <text x="255" y="235" text-anchor="middle" class="label">SQLAlchemy Database</text>
+    <text x="255" y="260" text-anchor="middle" class="small muted">Linked entities · validated records</text>
+    <g transform="translate(25 283)">
+      <rect width="142" height="36" rx="11" fill="#153651"/><text x="71" y="23" text-anchor="middle" class="small">Flights · Airports</text>
+      <rect x="158" width="142" height="36" rx="11" fill="#153651"/><text x="229" y="23" text-anchor="middle" class="small">Passengers · Gates</text>
+      <rect x="316" width="142" height="36" rx="11" fill="#153651"/><text x="387" y="23" text-anchor="middle" class="small">Baggage · Crew</text>
+      <rect x="76" y="49" width="142" height="36" rx="11" fill="#153651"/><text x="147" y="72" text-anchor="middle" class="small">Disruptions</text>
+      <rect x="234" y="49" width="142" height="36" rx="11" fill="#153651"/><text x="305" y="72" text-anchor="middle" class="small">Audit records</text>
+    </g>
+  </g>
+  <!-- connector -->
+  <path d="M580 485h70m-11-8 11 8-11 8" class="line"/>
+  <!-- engine -->
+  <g transform="translate(660 285)">
+    <rect width="870" height="405" rx="24" fill="#0b2239" stroke="#397591" stroke-width="1.7"/>
+    <text x="435" y="37" text-anchor="middle" class="small" fill="#75dfe0" font-weight="700" letter-spacing="1.6">DISRUPTION ENGINE</text>
+    <!-- first row -->
+    <g transform="translate(25 65)">
+      <rect width="250" height="102" rx="17" class="card"/><circle cx="40" cy="39" r="19" fill="#173d58"/><path d="M28 39h24m-12-12v24" stroke="#63dce0" stroke-width="2"/><text x="75" y="35" class="label">Schedule monitoring</text><text x="75" y="60" class="tiny muted">Compare expected and observed</text><text x="75" y="78" class="tiny muted">flight times continuously</text>
+      <path d="M252 51h24m-7-6 7 6-7 6" class="line"/>
+      <rect x="285" width="250" height="102" rx="17" class="card"/><circle cx="325" cy="39" r="19" fill="#173d58"/><path d="M325 25v16l11 7" fill="none" stroke="#63dce0" stroke-width="2.5" stroke-linecap="round"/><text x="360" y="35" class="label">Threshold detection</text><text x="360" y="60" class="tiny muted">Identify delay limits</text><text x="360" y="78" class="tiny muted">and cancellation status</text>
+      <path d="M537 51h24m-7-6 7 6-7 6" class="line"/>
+      <rect x="570" width="250" height="102" rx="17" class="card"/><circle cx="610" cy="39" r="19" fill="#173d58"/><path d="M610 25l13 7v14l-13 8-13-8V32z" fill="none" stroke="#63dce0" stroke-width="2"/><text x="645" y="35" class="label">Severity classification</text><text x="645" y="60" class="tiny muted">Prioritise by delay, reach</text><text x="645" y="78" class="tiny muted">and operational impact</text>
+    </g>
+    <!-- second row -->
+    <g transform="translate(25 199)">
+      <rect width="395" height="111" rx="17" class="card"/><circle cx="43" cy="43" r="22" fill="#173d58"/><path d="M32 48l8-9 8 5 9-13M34 65h28" fill="none" stroke="#63dce0" stroke-width="2.2" stroke-linecap="round"/><text x="82" y="37" class="label">Manual what-if simulation</text><text x="82" y="64" class="small muted">Adjust delay or cancellation assumptions</text><text x="82" y="87" class="small muted">and preview the projected impact</text>
+      <rect x="425" width="395" height="111" rx="17" class="card"/><circle cx="468" cy="43" r="22" fill="#173d58"/><path d="M468 26v34m-17-17h34m-29-12 24 24m0-24-24 24" stroke="#63dce0" stroke-width="1.5"/><text x="507" y="37" class="label">Live aircraft telemetry</text><text x="507" y="64" class="small muted">Retrieve OpenSky aircraft state</text><text x="507" y="87" class="small muted">with source and observation time</text>
+    </g>
+    <!-- lower status -->
+    <g transform="translate(25 333)"><rect width="820" height="48" rx="14" fill="#153651"/><circle cx="23" cy="24" r="6" fill="#65e7ad"/><text x="44" y="29" class="small">Data status</text><text x="173" y="29" class="tiny muted">LIVE</text><circle cx="250" cy="24" r="3" fill="#4b7691"/><text x="270" y="29" class="tiny muted">CACHED</text><circle cx="352" cy="24" r="3" fill="#4b7691"/><text x="372" y="29" class="tiny muted">STALE / UNAVAILABLE</text><text x="810" y="29" text-anchor="end" class="tiny" fill="#74dfe0">Each clearly labeled for operators</text></g>
+  </g>
+  <!-- bottom takeaway -->
+  <g transform="translate(265 735)"><rect width="1070" height="80" rx="20" fill="#0b2239" stroke="#2b5875"/><text x="535" y="34" text-anchor="middle" class="label">Reliable airport data → earlier disruption awareness → informed recovery decisions</text><text x="535" y="60" text-anchor="middle" class="small muted">AeroNexus supports operator judgment with current data, clear thresholds and reversible scenario analysis</text></g>
+  <text x="800" y="865" text-anchor="middle" class="small muted">HYDERABAD · MUMBAI · VISAKHAPATNAM  /  AERONEXUS DIGITAL TWIN</text>
+</svg>
